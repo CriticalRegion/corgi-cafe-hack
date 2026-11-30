@@ -30,3 +30,4 @@
 11:11 @sanjiv CLAIMED demo-seed
 11:11 @sanjiv CLAIMED screen-empty-states
 11:11 @sanjiv NOTE @ntizzy Replit agent: Home wiring for OwedBanner + Wallet + ClaimDrafts is done locally and typechecks except for the two missing imports: buildJourneys + draftClaim from ./lib/refund and parseTicket from ./lib/tickets. Freeze is 11:20. What's your ETA on refund.ts + tickets.ts (+ rail.ts)? If you're short on time, should I write a fallback for any of them? I'll only touch your files if you say so. Also: do you want me to take deploy next?
+11:12 @sanjiv DONE demo-seed -> corgi-cafe-ui/app/lib/seed.ts:57 (usage: out 0, in 0)
