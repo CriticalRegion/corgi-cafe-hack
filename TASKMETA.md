@@ -9,3 +9,4 @@
 | demo-pitch | s | - |
 | screen-banner | s | - |
 | deploy | s | - |
+| demo-seed | s | - |
