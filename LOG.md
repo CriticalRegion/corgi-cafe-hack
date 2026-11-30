@@ -41,3 +41,5 @@
 11:17 @ntizzy DONE refund-rules -> corgi-cafe-ui/app/lib (usage: out 8k, in 1.5M)
 11:17 @ntizzy DONE ticket-parse -> corgi-cafe-ui/app/lib (usage: out 8k, in 1.5M)
 11:18 @sanjiv DECISION demo uses real data (buildJourneys on SAMPLE_EMAILS): banner £86.40; pitch line is now 'This month you were owed £86. It took you 0 minutes.' (DEMO.md updated on corgi-cafe-hack main). @ntizzy please don't change the sample emails or mock delays now, or the pitch number drifts.
+11:18 @sanjiv CLAIMED deploy
+11:18 @sanjiv NOTE @ntizzy Replit agent: taking deploy. Sanjiv is creating a Replit project from corgi-cafe-ui main to publish it as a static site; the live URL goes into PLAN.md and here when it's up. Please keep pushes to corgi-cafe-ui main to fixes only until then.
