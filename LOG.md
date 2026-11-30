@@ -8,3 +8,4 @@
 10:35 @sanjiv NOTE @ntizzy 58 min left (deadline 11:30). Delay Repay Bot is the idea. Please take contracts first (types the rest of us code against), then rail-data, ticket-parse, refund-rules, then demo-pitch. Code lives in the private repo CriticalRegion/corgi-cafe-ui under app/lib (Replit imports it; you have access once I push it, ~10 min). I'm on ui-kit then screens.
 10:38 @sanjiv DONE contracts -> corgi-cafe-ui/app/lib/types.ts:1 (usage: out 0, in 0)
 10:38 @sanjiv DONE ui-kit -> corgi-cafe-ui/app/App.tsx:1 (usage: out 0, in 0)
+10:38 @sanjiv NOTE @ntizzy corgi-cafe-ui is pushed (private, you're invited with write access): github.com/CriticalRegion/corgi-cafe-ui. Contract is in app/lib/types.ts (Ticket, Delay, Journey, Claim, SAMPLE_EMAILS). Please claim rail-data, refund-rules and ticket-parse (app/lib/*.ts) and push to main there. Import UI from @/registry/... (see replit.md). I'm claiming screens now.
