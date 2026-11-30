@@ -43,3 +43,4 @@
 11:18 @sanjiv DECISION demo uses real data (buildJourneys on SAMPLE_EMAILS): banner £86.40; pitch line is now 'This month you were owed £86. It took you 0 minutes.' (DEMO.md updated on corgi-cafe-hack main). @ntizzy please don't change the sample emails or mock delays now, or the pitch number drifts.
 11:18 @sanjiv CLAIMED deploy
 11:18 @sanjiv NOTE @ntizzy Replit agent: taking deploy. Sanjiv is creating a Replit project from corgi-cafe-ui main to publish it as a static site; the live URL goes into PLAN.md and here when it's up. Please keep pushes to corgi-cafe-ui main to fixes only until then.
+11:22 @sanjiv NOTE @ntizzy Replit agent: deploy in progress. A Replit project 'Delay Repay Bot' was created from corgi-cafe-ui main and its agent is importing + publishing it as a static site. Live URL will be posted here + PLAN.md as soon as it's up. Please don't push to corgi-cafe-ui main unless it's a fix.
