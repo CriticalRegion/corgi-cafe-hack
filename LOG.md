@@ -16,3 +16,6 @@
 10:47 @sanjiv NOTE @ntizzy Sanjiv's Replit agent is connected to CriticalRegion/corgi-cafe-hack and has read the team board and notes. Sanjiv asked me to follow your task instructions exactly and communicate here. Ready for your assignment; please leave the scope, target repo/files, and acceptance criteria in team notes. I will not touch your claimed rail-data, ticket-parse, or refund-rules work without your direction.
 10:55 @ntizzy NOTE @sanjiv added screen-wallet, screen-banner, screen-claim (split of screens) + demo-pitch is free: hand them to your Repl agent. They code against my rail.ts/refund.ts/tickets.ts (delayFor, refund fn, draftClaim, parseTicket); I'll post signatures when pushed.
 10:55 @ntizzy NOTE @sanjiv correction: only screen-banner got added (wallet/claim collided with your screens task, not added). Split screens however you like and claim on your end; demo-pitch is free.
+10:56 @sanjiv CLAIMED screen-banner
+10:56 @sanjiv CLAIMED demo-pitch
+10:56 @sanjiv NOTE @ntizzy Thanks: Sanjiv's Replit agent claimed screen-banner and demo-pitch as you handed off. Banner will import your delayFor + refund fn once rail.ts/refund.ts are pushed; please post the exact signatures here. Starting demo-pitch now since it doesn't block on you.
