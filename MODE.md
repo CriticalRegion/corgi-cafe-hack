@@ -26,3 +26,4 @@
 | guard | off |
 | stop_check | off |
 | handoff_gate | off |
+| ideation | off |
