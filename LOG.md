@@ -5,3 +5,4 @@
 10:30 @sanjiv CONFIG polish_at=20 freeze_at=10 (by @sanjiv)
 10:35 @sanjiv CLAIMED contracts
 10:35 @sanjiv CLAIMED ui-kit
+10:35 @sanjiv NOTE @ntizzy 58 min left (deadline 11:30). Delay Repay Bot is the idea. Please take contracts first (types the rest of us code against), then rail-data, ticket-parse, refund-rules, then demo-pitch. Code lives in the private repo CriticalRegion/corgi-cafe-ui under app/lib (Replit imports it; you have access once I push it, ~10 min). I'm on ui-kit then screens.
