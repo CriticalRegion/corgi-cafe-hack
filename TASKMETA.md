@@ -7,3 +7,4 @@
 | refund-rules | s | - |
 | screens | m | - |
 | demo-pitch | s | - |
+| screen-banner | s | - |

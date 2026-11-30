@@ -7,3 +7,4 @@
 | refund-rules | @ntizzy | doing | contracts | files: corgi-cafe-ui/app/lib/refund.ts; done: Delay Repay bands (15-29 25%, 30-59 50%, 60-119 100% single, 120+ 100% return) -> refund amount; draftClaim() returns filled claim text |
 | screens | @sanjiv | doing | ui-kit,contracts | files: corgi-cafe-ui/app/pages; done: ticket wallet, 'You're owed £X' banner, one-tap claim drafts, using registry components and the corgi theme |
 | demo-pitch | - | todo | screens | files: corgi-cafe-hack/DEMO.md; done: 60-90s demo script + pitch ('This month you were owed £47. It took you 0 minutes.'), README updated, submission text |
+| screen-banner | - | todo | contracts,ui-kit | files: corgi-cafe-ui/app/components/OwedBanner.tsx; done: 'You're owed £X' banner summing refunds across tickets using delayFor + refund fn |
