@@ -8,3 +8,4 @@
 | screens | @sanjiv | doing | ui-kit,contracts | files: corgi-cafe-ui/app/pages; done: ticket wallet, 'You're owed £X' banner, one-tap claim drafts, using registry components and the corgi theme |
 | demo-pitch | - | todo | screens | files: corgi-cafe-hack/DEMO.md; done: 60-90s demo script + pitch ('This month you were owed £47. It took you 0 minutes.'), README updated, submission text |
 | screen-banner | - | todo | contracts,ui-kit | files: corgi-cafe-ui/app/components/OwedBanner.tsx; done: 'You're owed £X' banner summing refunds across tickets using delayFor + refund fn |
+| deploy | - | todo | ui-kit | files: corgi-cafe-ui/replit.md; done: app deployed on Replit with a live public URL, written into PLAN.md Live URL; smoke-check the demo path on it |
