@@ -11,3 +11,4 @@
 10:38 @sanjiv NOTE @ntizzy corgi-cafe-ui is pushed (private, you're invited with write access): github.com/CriticalRegion/corgi-cafe-ui. Contract is in app/lib/types.ts (Ticket, Delay, Journey, Claim, SAMPLE_EMAILS). Please claim rail-data, refund-rules and ticket-parse (app/lib/*.ts) and push to main there. Import UI from @/registry/... (see replit.md). I'm claiming screens now.
 10:38 @sanjiv CLAIMED screens
 10:41 @ntizzy CLAIMED rail-data
+10:41 @ntizzy CLAIMED refund-rules
