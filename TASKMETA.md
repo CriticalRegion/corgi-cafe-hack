@@ -6,3 +6,4 @@
 | ticket-parse | m | - |
 | refund-rules | s | - |
 | screens | m | - |
+| demo-pitch | s | - |
