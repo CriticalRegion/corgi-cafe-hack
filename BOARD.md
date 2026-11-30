@@ -10,5 +10,5 @@
 | screen-banner | @sanjiv | doing | contracts,ui-kit | files: corgi-cafe-ui/app/components/OwedBanner.tsx; done: 'You're owed £X' banner summing refunds across tickets using delayFor + refund fn |
 | deploy | - | todo | ui-kit | files: corgi-cafe-ui/replit.md; done: app deployed on Replit with a live public URL, written into PLAN.md Live URL; smoke-check the demo path on it |
 | demo-seed | @sanjiv | doing | contracts | files: corgi-cafe-ui/app/lib/seed.ts; done: seeded wallet of ~5 tickets from SAMPLE_EMAILS with varied delays so the banner reads about £47 on first load |
-| screen-empty-states | - | todo | ui-kit | files: corgi-cafe-ui/app/components/States.tsx; done: empty, loading and 'no delay found' states with real copy, corgi theme |
+| screen-empty-states | @sanjiv | doing | ui-kit | files: corgi-cafe-ui/app/components/States.tsx; done: empty, loading and 'no delay found' states with real copy, corgi theme |
 | submission-video | - | todo | deploy | files: corgi-cafe-hack/DEMO.md; done: screen recording of the 60-90s demo path on the live URL, link added to submission text |

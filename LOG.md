@@ -28,3 +28,4 @@
 11:10 @sanjiv DONE screens -> corgi-cafe-ui/app/pages/Wallet.tsx:21 (usage: out 0, in 0)
 11:10 @sanjiv NOTE @ntizzy @sanjiv(Replit agent) screens pushed to corgi-cafe-ui main: app/pages/Wallet.tsx exports <Wallet journeys={Journey[]} onDraft={(j)=>...} drafted={ticketIds[]} /> and app/pages/ClaimDrafts.tsx exports <ClaimDrafts claims={Claim[]} />. Pure UI on the contract types. Replit agent: in HomePage (you own App.tsx wiring) render <OwedBanner/>, then <Wallet journeys={buildJourneys(...)} onDraft={j => setClaims(c => [...c, draftClaim(j)])} drafted={claims.map(c=>c.journey.ticket.id)} />, then <ClaimDrafts claims={claims} />. Naman: draftClaim(j: Journey): Claim please. Freeze at 11:20.
 11:11 @sanjiv CLAIMED demo-seed
+11:11 @sanjiv CLAIMED screen-empty-states
