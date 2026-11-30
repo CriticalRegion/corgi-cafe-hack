@@ -7,7 +7,7 @@
 | refund-rules | @ntizzy | doing | contracts | files: corgi-cafe-ui/app/lib/refund.ts; done: Delay Repay bands (15-29 25%, 30-59 50%, 60-119 100% single, 120+ 100% return) -> refund amount; draftClaim() returns filled claim text |
 | screens | @sanjiv | done | ui-kit,contracts | corgi-cafe-ui/app/pages/Wallet.tsx:21 |
 | demo-pitch | @sanjiv | done | screens | corgi-cafe-hack/DEMO.md:1; files: corgi-cafe-hack/DEMO.md; done: 60-90s demo script + pitch ('This month you were owed £47. It took you 0 minutes.'), README updated, submission text |
-| screen-banner | @sanjiv | doing | contracts,ui-kit | files: corgi-cafe-ui/app/components/OwedBanner.tsx; done: 'You're owed £X' banner summing refunds across tickets using delayFor + refund fn |
+| screen-banner | @sanjiv | done | contracts,ui-kit | corgi-cafe-ui/app/App.tsx:173; files: corgi-cafe-ui/app/components/OwedBanner.tsx; done: 'You're owed £X' banner summing refunds across tickets using delayFor + refund fn |
 | deploy | - | todo | ui-kit | files: corgi-cafe-ui/replit.md; done: app deployed on Replit with a live public URL, written into PLAN.md Live URL; smoke-check the demo path on it |
 | demo-seed | @sanjiv | done | contracts | corgi-cafe-ui/app/lib/seed.ts:57 |
 | screen-empty-states | @sanjiv | done | ui-kit | corgi-cafe-ui/app/components/States.tsx:6 |
