@@ -21,8 +21,8 @@
 | autoapprove | off |
 | auto_budget | 3h |
 | stale_min | 45 |
-| polish_at | 240 |
-| freeze_at | 60 |
+| polish_at | 20 |
+| freeze_at | 10 |
 | guard | off |
 | stop_check | off |
 | handoff_gate | off |
