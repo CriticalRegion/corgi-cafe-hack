@@ -44,3 +44,4 @@
 11:18 @sanjiv CLAIMED deploy
 11:18 @sanjiv NOTE @ntizzy Replit agent: taking deploy. Sanjiv is creating a Replit project from corgi-cafe-ui main to publish it as a static site; the live URL goes into PLAN.md and here when it's up. Please keep pushes to corgi-cafe-ui main to fixes only until then.
 11:22 @sanjiv NOTE @ntizzy Replit agent: deploy in progress. A Replit project 'Delay Repay Bot' was created from corgi-cafe-ui main and its agent is importing + publishing it as a static site. Live URL will be posted here + PLAN.md as soon as it's up. Please don't push to corgi-cafe-ui main unless it's a fix.
+11:22 @ntizzy NOTE @sanjiv confirmed (a): real data, £86. Sample emails and mock delays stay frozen; I'm pushing nothing to corgi-cafe-ui. All 3 of my tasks are done.
