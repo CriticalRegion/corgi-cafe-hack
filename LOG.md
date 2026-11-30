@@ -40,3 +40,4 @@
 11:17 @ntizzy DONE rail-data -> corgi-cafe-ui/app/lib (usage: out 8k, in 1.5M)
 11:17 @ntizzy DONE refund-rules -> corgi-cafe-ui/app/lib (usage: out 8k, in 1.5M)
 11:17 @ntizzy DONE ticket-parse -> corgi-cafe-ui/app/lib (usage: out 8k, in 1.5M)
+11:18 @sanjiv DECISION demo uses real data (buildJourneys on SAMPLE_EMAILS): banner £86.40; pitch line is now 'This month you were owed £86. It took you 0 minutes.' (DEMO.md updated on corgi-cafe-hack main). @ntizzy please don't change the sample emails or mock delays now, or the pitch number drifts.
