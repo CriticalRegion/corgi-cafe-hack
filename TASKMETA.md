@@ -11,3 +11,4 @@
 | deploy | s | - |
 | demo-seed | s | - |
 | screen-empty-states | s | - |
+| submission-video | s | - |
