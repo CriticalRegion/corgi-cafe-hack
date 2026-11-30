@@ -10,14 +10,14 @@ For UK rail passengers who never claim delay compensation because the forms are 
 | 0:00-0:12 | Title / ticket wallet | "Your train was late last week. You're probably owed money. Most people never claim it, because claiming means digging out the ticket, checking the delay, working out the band and filling in a form before the 28-day deadline." |
 | 0:12-0:25 | Paste an e-ticket email into the wallet | "Delay Repay Bot reads your e-ticket email. Operator, route, times, price and booking reference are pulled out automatically." |
 | 0:25-0:40 | Wallet fills with journeys, each tagged with minutes late and a band | "It checks what actually happened to each train and applies the Delay Repay bands: 15 to 29 minutes gets 25%, 30 to 59 gets 50%, an hour or more gets the full single fare, and two hours or more gets the full return." |
-| 0:40-0:52 | "You're owed £X" banner | "This month you were owed £47. It took you 0 minutes to find out." |
+| 0:40-0:52 | "You're owed £X" banner | "This month you were owed £86. It took you 0 minutes to find out." |
 | 0:52-1:05 | Tap a journey: drafted claim with booking ref, times, delay and amount, plus the 28-day deadline | "One tap gives you a finished claim, ready to paste into the operator's form, with the deadline so nothing expires." |
 | 1:05-1:15 | Back to the banner | "Delay Repay Bot: the refunds you're owed, without the paperwork. Built on Replit." |
 
 Demo path for judges: open the app, see the seeded wallet and banner, paste a sample email, open a claim draft, copy it.
 
 ## Pitch (30 seconds)
-UK rail passengers are entitled to Delay Repay compensation whenever a train is 15 minutes or more late, but claiming means finding the ticket, checking the delay, working out the band and filling in a form within 28 days. So most people don't. Delay Repay Bot turns that into one tap: it reads your e-tickets, checks each journey's delay, calculates what you're owed and drafts the claim. This month you were owed £47. It took you 0 minutes.
+UK rail passengers are entitled to Delay Repay compensation whenever a train is 15 minutes or more late, but claiming means finding the ticket, checking the delay, working out the band and filling in a form within 28 days. So most people don't. Delay Repay Bot turns that into one tap: it reads your e-tickets, checks each journey's delay, calculates what you're owed and drafts the claim. This month you were owed £86. It took you 0 minutes.
 
 ## Submission text
 **Delay Repay Bot** finds the train delay compensation you're owed and drafts the claim for you.
