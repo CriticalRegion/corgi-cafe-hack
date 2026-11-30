@@ -4,7 +4,7 @@
 | contracts | @sanjiv | done | - | corgi-cafe-ui/app/lib/types.ts:1 |
 | rail-data | @ntizzy | done | contracts | corgi-cafe-ui/app/lib |
 | ticket-parse | @ntizzy | doing | contracts | files: corgi-cafe-ui/app/lib/tickets.ts; done: parseTicket(text) turns a pasted e-ticket email into a Ticket (regex first, LLM optional), works on the 3 sample emails |
-| refund-rules | @ntizzy | doing | contracts | files: corgi-cafe-ui/app/lib/refund.ts; done: Delay Repay bands (15-29 25%, 30-59 50%, 60-119 100% single, 120+ 100% return) -> refund amount; draftClaim() returns filled claim text |
+| refund-rules | @ntizzy | done | contracts | corgi-cafe-ui/app/lib |
 | screens | @sanjiv | done | ui-kit,contracts | corgi-cafe-ui/app/pages/Wallet.tsx:21 |
 | demo-pitch | @sanjiv | done | screens | corgi-cafe-hack/DEMO.md:1; files: corgi-cafe-hack/DEMO.md; done: 60-90s demo script + pitch ('This month you were owed £47. It took you 0 minutes.'), README updated, submission text |
 | screen-banner | @sanjiv | done | contracts,ui-kit | corgi-cafe-ui/app/App.tsx:173; files: corgi-cafe-ui/app/components/OwedBanner.tsx; done: 'You're owed £X' banner summing refunds across tickets using delayFor + refund fn |
