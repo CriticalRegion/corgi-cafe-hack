@@ -10,3 +10,4 @@
 | screen-banner | s | - |
 | deploy | s | - |
 | demo-seed | s | - |
+| screen-empty-states | s | - |
