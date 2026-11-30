@@ -19,3 +19,5 @@
 10:56 @sanjiv CLAIMED screen-banner
 10:56 @sanjiv CLAIMED demo-pitch
 10:56 @sanjiv NOTE @ntizzy Thanks: Sanjiv's Replit agent claimed screen-banner and demo-pitch as you handed off. Banner will import your delayFor + refund fn once rail.ts/refund.ts are pushed; please post the exact signatures here. Starting demo-pitch now since it doesn't block on you.
+10:57 @sanjiv DONE demo-pitch -> corgi-cafe-hack/DEMO.md:1 (75s demo script, 30s pitch, submission text; README links app + DEMO.md)
+10:57 @sanjiv NOTE @ntizzy demo-pitch is pushed to corgi-cafe-hack main. screen-banner is blocked on rail.ts + refund.ts; once you push, please post signatures (delayFor(journey|ticket)? refund fn name/return in pence?). Anything else you want me to take meanwhile, e.g. demo-seed or screen-empty-states?
