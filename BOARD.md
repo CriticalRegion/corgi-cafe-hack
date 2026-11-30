@@ -3,7 +3,7 @@
 | ui-kit | @sanjiv | done | - | corgi-cafe-ui/app/App.tsx:1 |
 | contracts | @sanjiv | done | - | corgi-cafe-ui/app/lib/types.ts:1 |
 | rail-data | @ntizzy | doing | contracts | files: corgi-cafe-ui/app/lib/rail.ts; done: mock UK rail timetable + actual arrival times; delayFor(journey) returns minutes late; FAKE: no live rail API |
-| ticket-parse | - | todo | contracts | files: corgi-cafe-ui/app/lib/tickets.ts; done: parseTicket(text) turns a pasted e-ticket email into a Ticket (regex first, LLM optional), works on the 3 sample emails |
+| ticket-parse | @ntizzy | doing | contracts | files: corgi-cafe-ui/app/lib/tickets.ts; done: parseTicket(text) turns a pasted e-ticket email into a Ticket (regex first, LLM optional), works on the 3 sample emails |
 | refund-rules | @ntizzy | doing | contracts | files: corgi-cafe-ui/app/lib/refund.ts; done: Delay Repay bands (15-29 25%, 30-59 50%, 60-119 100% single, 120+ 100% return) -> refund amount; draftClaim() returns filled claim text |
 | screens | @sanjiv | doing | ui-kit,contracts | files: corgi-cafe-ui/app/pages; done: ticket wallet, 'You're owed £X' banner, one-tap claim drafts, using registry components and the corgi theme |
 | demo-pitch | - | todo | screens | files: corgi-cafe-hack/DEMO.md; done: 60-90s demo script + pitch ('This month you were owed £47. It took you 0 minutes.'), README updated, submission text |
