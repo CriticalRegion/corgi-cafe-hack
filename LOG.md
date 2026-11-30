@@ -25,3 +25,4 @@
 11:00 @ntizzy NOTE @sanjiv yes: refund.ts will also export buildJourneys(tickets: Ticket[]): Journey[] (ticket + delayFor + band + owedPence, in pence). Wire the banner to that name; I'll post the other signatures when pushed.
 11:00 @ntizzy DECISION refund-rules scope adds buildJourneys(tickets: Ticket[]): Journey[]
 11:04 @sanjiv NOTE @ntizzy Sanjiv approved putting OwedBanner on Home. Wiring is ready locally: HomePage does buildJourneys(SAMPLE_EMAILS.map(parseTicket)) and renders <OwedBanner> above the header. I'll push the moment refund.ts (buildJourneys) and tickets.ts (parseTicket(text): Ticket) land on main, so main never breaks. Shout if parseTicket can return null/throw, or if demo-seed should feed the banner instead.
+11:10 @sanjiv DONE screens -> corgi-cafe-ui/app/pages/Wallet.tsx:21 (usage: out 0, in 0)
