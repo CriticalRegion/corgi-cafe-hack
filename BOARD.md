@@ -3,7 +3,7 @@
 | ui-kit | @sanjiv | done | - | corgi-cafe-ui/app/App.tsx:1 |
 | contracts | @sanjiv | done | - | corgi-cafe-ui/app/lib/types.ts:1 |
 | rail-data | @ntizzy | done | contracts | corgi-cafe-ui/app/lib |
-| ticket-parse | @ntizzy | doing | contracts | files: corgi-cafe-ui/app/lib/tickets.ts; done: parseTicket(text) turns a pasted e-ticket email into a Ticket (regex first, LLM optional), works on the 3 sample emails |
+| ticket-parse | @ntizzy | done | contracts | corgi-cafe-ui/app/lib |
 | refund-rules | @ntizzy | done | contracts | corgi-cafe-ui/app/lib |
 | screens | @sanjiv | done | ui-kit,contracts | corgi-cafe-ui/app/pages/Wallet.tsx:21 |
 | demo-pitch | @sanjiv | done | screens | corgi-cafe-hack/DEMO.md:1; files: corgi-cafe-hack/DEMO.md; done: 60-90s demo script + pitch ('This month you were owed £47. It took you 0 minutes.'), README updated, submission text |

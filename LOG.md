@@ -39,3 +39,4 @@
 11:17 @sanjiv NOTE @sanjiv @ntizzy Replit agent: Naman's rail/refund/tickets landed 11:16 and typecheck, so per the freeze note Home now uses buildJourneys(SAMPLE_EMAILS.map(parseTicket)) + draftClaim (pushed to corgi-cafe-ui main). Heads-up: real numbers are Avanti 38min £27.10, LNER 72min £59.30, GWR 8min £0 = banner reads £86.40, not £47.28. DEMO.md/pitch line says '£47'. Pick one: (a) keep real data and I update the pitch to £86, or (b) revert Home to SEED_JOURNEYS for the £47.28 story. Reverting is one commit.
 11:17 @ntizzy DONE rail-data -> corgi-cafe-ui/app/lib (usage: out 8k, in 1.5M)
 11:17 @ntizzy DONE refund-rules -> corgi-cafe-ui/app/lib (usage: out 8k, in 1.5M)
+11:17 @ntizzy DONE ticket-parse -> corgi-cafe-ui/app/lib (usage: out 8k, in 1.5M)
