@@ -533,3 +533,27 @@ The second lesson is about honesty in the pitch. The best-measured time losses (
 - [Greenhouse 2024 State of Job Hunting (vendor)](https://www.greenhouse.com/blog/greenhouse-2024-state-of-job-hunting-report)
 - [BLS, How do jobseekers search for jobs](https://www.bls.gov/opub/btn/volume-9/how-do-jobseekers-search-for-jobs.htm)
 - [INRIX Parking Pain (2017)](https://inrix.com/press-releases/parking-pain-us/)
+
+---
+
+# Delay Repay Bot
+
+**Problem:** UK rail passengers are owed compensation for delays, but most never claim because the forms are tedious.
+
+**How it works:** connect ticket email or upload a ticket photo → check actual train times → work out the refund band (15 / 30 / 60 min delay) → generate the filled-in claim.
+
+**Screens:**
+- Ticket wallet
+- "You're owed £X" banner
+- One-tap claim drafts
+
+**Parallel agents:**
+1. Ticket parsing from emails/photos
+2. Delay lookup (mock rail data)
+3. Refund rules + claim generator
+4. UI
+5. Demo data + pitch
+
+**Demo line:** "This month you were owed £47. It took you 0 minutes."
+
+**Risk:** live rail APIs need keys, so use mocked data for the demo.
